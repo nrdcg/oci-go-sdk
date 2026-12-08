@@ -211,6 +211,7 @@ const (
 	BdsInstanceClusterVersionOdh1  BdsInstanceClusterVersionEnum = "ODH1"
 	BdsInstanceClusterVersionOdh09 BdsInstanceClusterVersionEnum = "ODH0_9"
 	BdsInstanceClusterVersionOdh20 BdsInstanceClusterVersionEnum = "ODH2_0"
+	BdsInstanceClusterVersionOdh30 BdsInstanceClusterVersionEnum = "ODH3_0"
 )
 
 var mappingBdsInstanceClusterVersionEnum = map[string]BdsInstanceClusterVersionEnum{
@@ -219,6 +220,7 @@ var mappingBdsInstanceClusterVersionEnum = map[string]BdsInstanceClusterVersionE
 	"ODH1":   BdsInstanceClusterVersionOdh1,
 	"ODH0_9": BdsInstanceClusterVersionOdh09,
 	"ODH2_0": BdsInstanceClusterVersionOdh20,
+	"ODH3_0": BdsInstanceClusterVersionOdh30,
 }
 
 var mappingBdsInstanceClusterVersionEnumLowerCase = map[string]BdsInstanceClusterVersionEnum{
@@ -227,6 +229,7 @@ var mappingBdsInstanceClusterVersionEnumLowerCase = map[string]BdsInstanceCluste
 	"odh1":   BdsInstanceClusterVersionOdh1,
 	"odh0_9": BdsInstanceClusterVersionOdh09,
 	"odh2_0": BdsInstanceClusterVersionOdh20,
+	"odh3_0": BdsInstanceClusterVersionOdh30,
 }
 
 // GetBdsInstanceClusterVersionEnumValues Enumerates the set of values for BdsInstanceClusterVersionEnum
@@ -246,6 +249,7 @@ func GetBdsInstanceClusterVersionEnumStringValues() []string {
 		"ODH1",
 		"ODH0_9",
 		"ODH2_0",
+		"ODH3_0",
 	}
 }
 

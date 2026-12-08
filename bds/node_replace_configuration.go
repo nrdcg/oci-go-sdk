@@ -48,6 +48,9 @@ type NodeReplaceConfiguration struct {
 
 	// The secretId for the clusterAdminPassword.
 	SecretId *string `mandatory:"false" json:"secretId"`
+
+	// Shape to be used for node replacement
+	Shape *string `mandatory:"false" json:"shape"`
 }
 
 func (m NodeReplaceConfiguration) String() string {
@@ -76,6 +79,7 @@ func (m NodeReplaceConfiguration) ValidateEnumValue() (bool, error) {
 func (m *NodeReplaceConfiguration) UnmarshalJSON(data []byte) (e error) {
 	model := struct {
 		SecretId          *string                                    `json:"secretId"`
+		Shape             *string                                    `json:"shape"`
 		Id                *string                                    `json:"id"`
 		BdsInstanceId     *string                                    `json:"bdsInstanceId"`
 		DisplayName       *string                                    `json:"displayName"`
@@ -93,6 +97,8 @@ func (m *NodeReplaceConfiguration) UnmarshalJSON(data []byte) (e error) {
 	}
 	var nn interface{}
 	m.SecretId = model.SecretId
+
+	m.Shape = model.Shape
 
 	m.Id = model.Id
 

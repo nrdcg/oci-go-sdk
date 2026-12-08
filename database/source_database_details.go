@@ -44,11 +44,10 @@ type SourceDatabaseDetails struct {
 	// - OLTP - indicates an Autonomous AI Transaction Processing database
 	// - DW - indicates an Autonomous AI Lakehouse database
 	// - AJD - indicates an Autonomous AI JSON Database
-	// - APEX - indicates an Autonomous AI Database with the Oracle APEX AI Application Development workload type.
+	// - APEX - indicates an Autonomous AI Database with the Oracle APEX Application Development workload type.
 	// - LH - indicates an Oracle Autonomous AI Lakehouse database
-	// **Note** Starting December 2026, DW will not be supported as a valid value for this parameter.
+	// - VEC - indicates an Autonomous AI Vector Database
 	// When creating an Autonomous AI Database, if this parameter is not specified, the default value is `OLTP`.
-	//
 	// This cannot be updated in parallel with any of the following: licenseModel, dbEdition, cpuCoreCount, computeCount, computeModel, adminPassword, whitelistedIps, isMTLSConnectionRequired, privateEndpointLabel, nsgIds, dbVersion, isRefreshable, dbName, scheduledOperations, dbToolsDetails, isLocalDataGuardEnabled, or isFreeTier.
 	DbWorkload SourceDatabaseDetailsDbWorkloadEnum `mandatory:"false" json:"dbWorkload,omitempty"`
 }
@@ -82,6 +81,7 @@ const (
 	SourceDatabaseDetailsDbWorkloadAjd  SourceDatabaseDetailsDbWorkloadEnum = "AJD"
 	SourceDatabaseDetailsDbWorkloadApex SourceDatabaseDetailsDbWorkloadEnum = "APEX"
 	SourceDatabaseDetailsDbWorkloadLh   SourceDatabaseDetailsDbWorkloadEnum = "LH"
+	SourceDatabaseDetailsDbWorkloadVec  SourceDatabaseDetailsDbWorkloadEnum = "VEC"
 )
 
 var mappingSourceDatabaseDetailsDbWorkloadEnum = map[string]SourceDatabaseDetailsDbWorkloadEnum{
@@ -90,6 +90,7 @@ var mappingSourceDatabaseDetailsDbWorkloadEnum = map[string]SourceDatabaseDetail
 	"AJD":  SourceDatabaseDetailsDbWorkloadAjd,
 	"APEX": SourceDatabaseDetailsDbWorkloadApex,
 	"LH":   SourceDatabaseDetailsDbWorkloadLh,
+	"VEC":  SourceDatabaseDetailsDbWorkloadVec,
 }
 
 var mappingSourceDatabaseDetailsDbWorkloadEnumLowerCase = map[string]SourceDatabaseDetailsDbWorkloadEnum{
@@ -98,6 +99,7 @@ var mappingSourceDatabaseDetailsDbWorkloadEnumLowerCase = map[string]SourceDatab
 	"ajd":  SourceDatabaseDetailsDbWorkloadAjd,
 	"apex": SourceDatabaseDetailsDbWorkloadApex,
 	"lh":   SourceDatabaseDetailsDbWorkloadLh,
+	"vec":  SourceDatabaseDetailsDbWorkloadVec,
 }
 
 // GetSourceDatabaseDetailsDbWorkloadEnumValues Enumerates the set of values for SourceDatabaseDetailsDbWorkloadEnum
@@ -117,6 +119,7 @@ func GetSourceDatabaseDetailsDbWorkloadEnumStringValues() []string {
 		"AJD",
 		"APEX",
 		"LH",
+		"VEC",
 	}
 }
 
